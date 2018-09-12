@@ -1,0 +1,1 @@
+Welcome to the 4th Paradigm website repository. In this wiki, you'll find information about the website and how to contribute to it.
