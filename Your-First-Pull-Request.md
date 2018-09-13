@@ -36,7 +36,7 @@ You should be ready to start working on your changes now. Open the about.html in
     </h1>
 </div
 ```
-* Identify where your bio should go and add it inside of a new `<p></p>`. 
+* Identify where your bio should go and add it inside of a new `<p></p>`. Simply copy the format of the bio that is already on the page.
 * After you've made your change, you need to make a **commit**. To do this, start by staging the file that you want to commit by executing the command `git add about.html`. Then, commit the file with `git commit about.html`. A commit can be thought of as a record of a change to your branch. You should make a commit for every individual change you make. For this exercise, one commit is sufficient.
 
 ## Pull requests
