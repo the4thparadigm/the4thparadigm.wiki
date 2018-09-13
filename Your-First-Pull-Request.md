@@ -26,12 +26,12 @@ You should be ready to start working on your changes now. Open the about.html in
 * Tags are hierarchical. In other words, any tag could contain any number other tags, each of which could contain tags, and so on. It looks like this:
 ```
 <div>
-\t<h1>
-\t\t<p>
-\t\t</p>
-\t\t<p>
-\t\t</p>
-\t<h1>
-\t</h1>
+    <h1>
+        <p>
+        </p>
+        <p>
+        </p>
+    <h1>
+    </h1>
 </div
 ```
