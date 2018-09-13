@@ -1,5 +1,6 @@
 # Introduction
 > Before beginning, make sure you have an IDE and Git installed.
+
 First off, let's go over some key vocabulary.
 * **Branch**: A separate version of the project where you can work without changing the live version. 
 * **Commit**: A way to containerize specific changes.
