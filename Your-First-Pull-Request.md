@@ -14,6 +14,24 @@ For your first pull request, you'll be adding a biography for yourself to our me
 
 # Setting up
 The first thing you need to do is set up a local copy of the project on your machine. 
-* Start by forking the website repository. 
+* Start by forking the website repository. This can be thought of as mirroring the project on your profile.
 * Now, navigate to your fork, (yourusername/csudsc.github.io) and click on "clone or download". Copy the link to your clipboard. 
-* Open a terminal emulator and type `git clone ` then paste the link from your clipboard. Press enter to run the command.
+* Open a terminal emulator and type `git clone ` then paste the link from your clipboard. Press enter to run the command. This will download a copy of your fork onto your computer.
+* Git uses **branches** to keep track of new features, changes, and bugfixes. Create a new branch with the command `git checkout -b example-branch-name`. `git checkout` switches branches, and the `-b` tag tells the terminal that you are switching to a new branch, the name of which you will specify. Branch names should be short, hyphen-separated descriptions of the branch's purpose. For this exercise, you can call it something like `add-dawson-bio`.
+
+# Making changes
+You should be ready to start working on your changes now. Open the about.html in your IDE. Read through the code and try to get an understanding of how it works. Here are some things you should pay attention to:
+* HTML uses 'tags' to format a webpage. For example, `<p></p>` denotes a paragraph. `<p> Hello world </p>` would create a paragraph with the content "Hello world".
+* All content in an HTML document must be closed within tags.
+* Tags are hierarchical. In other words, any tag could contain any number other tags, each of which could contain tags, and so on. It looks like this:
+```
+<div>
+\t<h1>
+\t\t<p>
+\t\t</p>
+\t\t<p>
+\t\t</p>
+\t<h1>
+\t</h1>
+</div
+```
