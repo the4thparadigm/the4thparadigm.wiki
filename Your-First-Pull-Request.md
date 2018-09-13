@@ -1,6 +1,6 @@
 > Before beginning, make sure you have an IDE and Git installed.
 
-### Introduction
+## Introduction
 
 First off, let's go over some key vocabulary.
 * **Branch**: A separate version of the project where you can work without changing the live version. 
