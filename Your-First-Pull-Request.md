@@ -23,7 +23,9 @@ The first thing you need to do is set up a local copy of the project on your mac
 ## Making changes
 You should be ready to start working on your changes now. Open the about.html in your IDE. Read through the code and try to get an understanding of how it works. Here are some things you should pay attention to:
 * HTML uses **tags** to format a webpage. For example, `<p></p>` denotes a paragraph. 
-```<p> Hello world </p>```
+```
+<p> Hello world </p>
+```
 This code would create a paragraph with the content "Hello world".
 * All content in an HTML document must be closed within tags.
 * Tags are hierarchical. In other words, any tag could contain any number other tags, each of which could contain tags, and so on. It looks like this:
